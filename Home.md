@@ -2,11 +2,16 @@ Welcome to the kiwi wiki!
 
 This page serves as this project's documentation.
 
+---
+
 # Table of Contents
 
 ## Introduction
 * [About kiwi](#)
-* [Getting Started](#)
+* [Installation](#)
+  * [Windows](#)
+  * [Linux](#)
+* [Quick Start](#)
 
 ## Basics
 * [Project Setup](#)
