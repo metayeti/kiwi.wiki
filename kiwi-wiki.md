@@ -1,1 +1,0 @@
-This page serves as this project's documentation.
