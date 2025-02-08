@@ -1,10 +1,28 @@
 <img src="https://raw.githubusercontent.com/metayeti/kiwi/refs/heads/main/dev/logo_medium.png?raw=true" height="96">
 
-# [kiwi wiki](https://github.com/metayeti/kiwi/wiki)
+# [kiwi Wiki Homepage](https://github.com/metayeti/kiwi/wiki)
 
-
-## Basics
+## Introduction
+* [About kiwi](#)
 * [Getting Started](#)
 
-## Editing
+## Basics
+* [Project Setup](#)
+* [Opening and Saving](#)
+* [Maps and Map Types](#)
 * [Workflow](#)
+
+## Editing
+* [Modes](#)
+* [Layers](#)
+  * [Tile Layers](#)
+  * [Object Layers](#)
+  * [Geometry Layers](#)
+
+## Exporting
+* [Exporting kiwi maps](#)
+* [Exporting JSON](#)
+
+## Preferences
+* [General](#)
+* [Interface](#)
