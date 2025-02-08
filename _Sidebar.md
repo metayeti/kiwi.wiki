@@ -3,9 +3,14 @@
 
 # [kiwi](https://github.com/metayeti/kiwi/wiki)
 
+# Table of Contents
+
 ## Introduction
 * [About kiwi](#)
-* [Getting Started](#)
+* [Installation](#)
+  * [Windows](#)
+  * [Linux](#)
+* [Quick Start](#)
 
 ## Basics
 * [Project Setup](#)
