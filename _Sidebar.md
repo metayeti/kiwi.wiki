@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/metayeti/kiwi/refs/heads/main/dev/logo_medium.png?raw=true" height="96">
 
-# [kiwi Wiki Homepage](https://github.com/metayeti/kiwi/wiki)
+# [kiwi wiki](https://github.com/metayeti/kiwi/wiki)
 
 ## Introduction
 * [About kiwi](#)
@@ -26,3 +26,4 @@
 ## Preferences
 * [General](#)
 * [Interface](#)
+
