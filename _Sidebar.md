@@ -1,5 +1,5 @@
 <br>
-<img src="https://raw.githubusercontent.com/metayeti/kiwi/refs/heads/main/dev/logo_medium.png?raw=true" height="256">
+<img src="https://raw.githubusercontent.com/metayeti/kiwi/refs/heads/main/dev/logo_medium.png?raw=true" height="192">
 
 # [Wiki Home Page](https://github.com/metayeti/kiwi/wiki)
 
