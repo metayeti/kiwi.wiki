@@ -1,1 +1,1 @@
-[![kiwi logo](dev/logo_medium.png)](https://github.com/metayeti/kiwi)
+[![kiwi logo](https://raw.githubusercontent.com/metayeti/kiwi/refs/heads/main/dev/logo_medium.png)](https://github.com/metayeti/kiwi)
